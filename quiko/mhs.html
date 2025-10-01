@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=z, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+      <link rel="stylesheet" href="./style.css">
+
+      <title>Responsive dashboard bla bla bla </title>
+</head>
+<body>
+    <div class="container">
+        <aside>
+            <!--top here!-->
+            <div class="top">
+                <div class="logo">
+                    <img src="/T3.png">
+                    <h2>SH<span class="danger">W </span></h2>
+                </div>
+            <div class="close" id="close-btn">
+                <span class='bx bx-x'></span>
+            </div>
+            </div>
+            <!--sidebar here-->
+            <div class="sidebar">
+                <a href="/dashboard.html">
+                    <span class="material-symbols-outlined">
+                        home
+                        </span>
+                    <h3>Dashboard</h3>
+                </a>
+                <a href="/index.html">
+                    <span class="material-symbols-outlined">
+                        potted_plant
+                        </span>
+                    <h3>Biodiversity</h3>
+                </a>
+                <a href="/bayArea.html">
+                    <span class="material-symbols-outlined">
+                        sensors
+                        </span>
+                    <h3>Bay area</h3>
+                </a>
+                <a href="/comunity.html">
+                    <span class="material-symbols-outlined">
+                        grass
+                        </span>
+                    <h3>Comunity</h3>
+                </a>
+                <a href="/yls.html">
+                    <span class="material-symbols-outlined">
+                        pest_control
+                        </span>
+                    <h3>YLC</h3>
+                    <span class="Messages-count">26</span>
+                </a>
+                <a href="/mhs.html" class="active">
+                    <span class="material-symbols-outlined">
+                        yard
+                        </span>
+                    <h3>MHS</h3>
+                </a>
+                <a href="/about.html">
+                    <span class="material-symbols-outlined">
+                        energy_program_time_used
+                        </span>
+                    <h3>About</h3>
+                </a>
+
+            </div>
+        </aside>
+        <!------------------- END OF ASIDE ---------------------->
+        <main>
+            <h1 class="title">dashboard</h1>
+            <div class="date">
+                <input type="date">
+            </div>
+
+            <div class="insights">
+                <div class="sales">
+                    <span class="bx bxs-bar-chart-alt-2"></span>
+                    <div class="middle">
+                        <div class="left">
+                            <h3>Total sales</h3>
+                            <h1>$25,024</h1>
+                        </div>
+                        <div class="progress">
+                            <svg>
+                                <circle cx='38' cy='38' r='36'></circle>
+                            </svg>
+                            <div class="number">
+                                    <p><b>81%</b></p>
+                            </div>
+                        </div>
+                    </div>
+                    <small class="text-muted">last 24 hours</small>
+                </div>
+                <!----------------------END OF SALES---------------------->
+                <div class="expenses">
+                    <span class="bx bxs-leaf"></span>
+                    <div class="middle">
+                        <div class="left">
+                            <h3>Total Expenses</h3>
+                            <h1>$25,024</h1>
+                        </div>
+                        <div class="progress">
+                            <svg>
+                                <circle cx='38' cy='38' r='36'></circle>
+                            </svg>
+                            <div class="number">
+                                    <p><b>62%</b></p>
+                            </div>
+                        </div>
+                    </div>
+                    <small class="text-muted">last 24 hours</small>
+                </div>
+                <!----------------------END OF Expenses ---------------------->
+                <div class="income">
+                    <span class="bx bxs-credit-card"></span>
+                    <div class="middle">
+                        <div class="left">
+                            <h3>Total Income</h3>
+                            <h1>$25,024</h1>
+                        </div>
+                        <div class="progress">
+                            <svg>
+                                <circle cx='38' cy='38' r='36'></circle>
+                            </svg>
+                            <div class="number">
+                                    <p><b>78%</b></p>
+                            </div>
+                        </div>
+                    </div>
+                    <small class="text-muted">last 24 hours</small>
+                </div>
+                <!----------------------END OF Income---------------------->
+            </div>
+        <!-----------------------End of insigths------------------->
+
+
+            <div class="recent-orders">
+                <h2>Recent order</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Products Name</th>
+                            <th>Products number</th>
+                            <th>Payment</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Foldable mini drone</td>
+                            <td>34243</td>
+                            <td>due</td>
+                            <td class="warning">Pending</td>
+                            <td class="primary">Details</td>
+                        </tr>
+                        <tr>
+                            <td>Foldable mini drone</td>
+                            <td>34243</td>
+                            <td>due</td>
+                            <td class="warning">Pending</td>
+                            <td class="primary">Details</td>
+                        </tr>
+                        <tr>
+                            <td>Foldable mini drone</td>
+                            <td>34243</td>
+                            <td>due</td>
+                            <td class="warning">Pending</td>
+                            <td class="primary">Details</td>
+                        </tr>
+                        <tr>
+                            <td>Foldable mini drone</td>
+                            <td>34243</td>
+                            <td>due</td>
+                            <td class="warning">Pending</td>
+                            <td class="primary">Details</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <a class="text-clean" href="#">show All</a>
+            </div>
+        </main>
+    
+                   
+        </div> 
+    </div>
+</body>
+</html>
+
